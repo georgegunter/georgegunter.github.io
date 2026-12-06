@@ -16,7 +16,7 @@ image:
 <h2>About George</h2>
 
 <figure>
-  <a href="{{ site.url }}/images/George_Headshot_LoRes.png"><img src="{{ site.url }}/images/George_Headshot_LoRes.png" alt="George Gunter"></a>
+  <a href="{{ site.url }}/images/George_Headshot_LoRes.png"><img src="{{ site.url }}/images/George_Headshot_LoRes.png" alt="George Gunter" style="height: 2in; width: auto;"></a>
 </figure>
 
 <p>I am a postdoctoral researcher in the Applied Artificial Intelligence (AAI) lab in the College of Information Sciences and Technology at Penn State University. My research applies formal methods to transportation cyber-physical systems (CPS). I design ways to supervise and assure CPS controlled by machine-learning (ML) and artificial-intelligence (AI) systems, so that the black-box nature of these systems can be made safe enough for safety-critical use.</p>
@@ -25,15 +25,20 @@ image:
 
 <div><a href="{{ site.url }}/download/George Gunter CV.pdf" class="btn btn-success">Curriculum Vitae</a></div>
 
-<h2>Research</h2>
+<h2>Current Research</h2>
 
 <p>My work sits at the intersection of control theory, formal methods, and transportation engineering.</p>
 
 <ul>
-  <li><strong>Safety supervision of automated vehicles.</strong> I develop and experimentally test control barrier functions that supervise automated vehicle controllers, including reinforcement-learning controllers, in live freeway traffic. I am responsible for implementing controllers on a live automated vehicle, collecting data, and analyzing it.</li>
-  <li><strong>Formal methods and verification.</strong> I have applied reachability analysis, control barrier functions, and neural-network verification to automated vehicle control.</li>
-  <li><strong>Cyber-security of mixed-autonomy traffic.</strong> I study how compromised adaptive cruise control vehicles can degrade traffic performance while remaining stealthy, and how to detect them from within the traffic flow.</li>
-  <li><strong>Transit headway management.</strong> I use formal methods to manage headways in high-frequency, fixed-line bus service, including eco-driving under headway constraints and computing headway bounds under worst-case bunching.</li>
+  <li><strong>Formal methods (FM) and verification for transportation CPS.</strong> My work focuses broadly on using formal methods (FM) to develop high-assurance real-time control approaches for operating transportation cyber-physical systems. In an FM approach, we define objectives as mathematical properties, which can be violated (false) or satisfied (true), and develop operational approaches to meet these property specifications.</li>
+  <li><strong>Transit management with FM-based control.</strong> I work on ways to operate transit systems using real-time control paired with formal methods. In particular, I have been exploring different formal real-time approaches to manage transit system regularity, or headway.</li>
+  <li><strong>Safety supervision of automated vehicles.</strong> I develop and experimentally test control barrier functions that supervise automated vehicle controllers, including reinforcement-learning controllers, in live freeway traffic.</li>
+</ul>
+
+<h2>Prior Research</h2>
+
+<ul>
+  <li><strong>Cyber-security of mixed-autonomy traffic.</strong> I have studied how compromised adaptive cruise control vehicles can degrade traffic performance while remaining stealthy, and how to detect them from within the traffic flow.</li>
   <li><strong>Traffic modeling and simulation.</strong> I build high-fidelity traffic microsimulations for traffic control, anomaly detection, and model calibration. I am a contributor to the microsimulation package Flow and the primary developer of the Anti-Flow package.</li>
 </ul>
 
@@ -41,7 +46,7 @@ image:
 
 <ul>
   <li><strong>Best Paper Award</strong>, International Conference on Cyber-Physical Systems (IC-CPS), 2025, for "Can control barrier functions keep automated vehicles safe in live freeway traffic?"</li>
-  <li><strong>NSF CPS Rising Star</strong>, 2023</li>
+  <li><strong>NSF CPS Rising Star</strong>, 2023. I was selected to participate in the NSF CPS Rising Stars workshop.</li>
   <li><strong>NSF Graduate Research Fellowship (NSF-GRFP)</strong>, 2020-2025. One of 20 civil engineers to receive the fellowship in 2020.</li>
   <li><strong>Dwight D. Eisenhower Transportation Fellow</strong>, Federal Highway Administration, 2020, 2023, 2024</li>
   <li><strong>University Graduate Fellow</strong>, Vanderbilt University, 2019-2022</li>
@@ -62,29 +67,6 @@ image:
   <li>G. Gunter, R. Stern, W. Barbour, R. Bhadani, M. Bunting, Y. Wang, D. Gloudemans, C. Janssen, B. Piccoli, B. Seibold, J. Sprinkle, D. Work. "Are commercially implemented adaptive cruise control systems string stable?" <em>IEEE Transactions on Intelligent Transportation Systems</em>, 2020.</li>
 </ul>
 
-<h2>Projects</h2>
-
-<ul>
-  <li><strong>US DOT SMART: Nashville Route 55 Intelligent Decision Support System</strong> (2026-present). Headway management for high-frequency bus lines using formal methods, high-fidelity simulation, and data analysis.</li>
-  <li><strong>NSF CPS Frontier: Computation-Aware Algorithmic Design for Cyber-Physical Systems</strong> (2022-2025). Experimental testing of the computational feasibility of safety-critical control algorithms on a live automated vehicle.</li>
-  <li><strong>C3AI: Detection of compromised automated vehicles in mixed-autonomy traffic</strong> (2021-2023). Digital-twin traffic models and anomaly detection algorithms for finding maliciously controlled vehicles.</li>
-  <li><strong>NSF CIRCLES</strong> (2019-2022). Verifying properties of traffic wave-smoothing controllers and supervising AV controllers for real-time safety.</li>
-  <li><strong>NSF STEAD</strong> (2018-2020). Experimental testing of string stability in commercial adaptive cruise control vehicles, with over 1000 miles of driving data collected across 7 vehicle makes.</li>
-</ul>
-
-<h2>Teaching and Mentoring</h2>
-
-<p>I believe in teaching through interactive, worked examples, and in bringing as much of the class as possible into the learning process. My teaching centers on computation in civil engineering: what state-of-the-art computational approaches offer, where their limitations lie, and how to connect ideas like numerical accuracy and run time to real engineering problems.</p>
-
-<ul>
-  <li><strong>Guest lecturer, <em>Introduction to Transportation Engineering</em></strong> (Vanderbilt, Spring 2024). Three lectures on traffic flow modeling; my redeveloped slides and examples were permanently adopted into the course.</li>
-  <li><strong>Guest lecturer, <em>Automated Vehicles and Traffic Flow</em></strong> (Vanderbilt, Fall 2023 and 2024). Lectures on car-following models and formal verification of AV control, along with Jupyter notebook simulations and visualization tools that were adopted into the course.</li>
-  <li><strong>Vanderbilt Program for Talented Youth</strong> (Fall 2022 / Spring 2023). Co-taught <em>Data Science for Transportation</em> to high-achieving high school students.</li>
-  <li><strong>Vanderbilt Summer Academy</strong> (Summer 2023). Co-taught an immersive robotics and electrical engineering course.</li>
-  <li><strong>Mentoring.</strong> I advised undergraduate Sadman Ahmad-Shanto on quantifying traffic wave characteristics with microsimulation, resulting in a Transportation Research Board publication; he is now a PhD student at the University of Southern California. I currently advise graduate student Gabin Chalayer on statistical models of bus operator interactions with automated headway management commands.</li>
-</ul>
-
-<p>I am interested in developing courses on real-time control and on formal methods for cyber-physical systems, with examples drawn from transportation, water, power, and other civil infrastructure.</p>
 
 <h2>Contact</h2>
 

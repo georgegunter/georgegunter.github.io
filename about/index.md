@@ -21,20 +21,25 @@ I received my PhD in Civil Engineering from Vanderbilt University in May 2025, a
 
 <div markdown="0"><a href="{{ site.url }}/download/George Gunter CV.pdf" class="btn btn-success">Curriculum Vitae</a></div>
 
-# Research
+# Current Research
 
 My work sits at the intersection of control theory, formal methods, and transportation engineering.
 
-- **Safety supervision of automated vehicles.** I develop and experimentally test control barrier functions that supervise automated vehicle controllers, including reinforcement-learning controllers, in live freeway traffic. I am responsible for implementing controllers on a live automated vehicle, collecting data, and analyzing it.
-- **Formal methods and verification.** I have applied reachability analysis, control barrier functions, and neural-network verification to automated vehicle control.
-- **Cyber-security of mixed-autonomy traffic.** I study how compromised adaptive cruise control vehicles can degrade traffic performance while remaining stealthy, and how to detect them from within the traffic flow.
-- **Transit headway management.** I use formal methods to manage headways in high-frequency, fixed-line bus service, including eco-driving under headway constraints and computing headway bounds under worst-case bunching.
+
+- **Formal methods (FM) and verification for transportation CPS.** My work focuses broadly on using a formal methods (FM) to develop high assurance real-time control approaches for operating transportation cyber-pphysical systems. In an FM approach, we define objectives as mathematical properties, which can be violated (false) or satisifed (true), and develop operational approaches to meet these property specifications.
+- **Transit management with FM based control.** I work on ways to operate transit systems using real-time control paired with formal methods. In particular, I have been exploring using different formal real time approaches to manage transit system regularity, or headway.
+- **Safety supervision of automated vehicles.** I develop and experimentally test control barrier functions that supervise automated vehicle controllers, including reinforcement-learning controllers, in live freeway traffic. 
+
+# Prior Research
+
+
+- **Cyber-security of mixed-autonomy traffic.** I have studied how compromised adaptive cruise control vehicles can degrade traffic performance while remaining stealthy, and how to detect them from within the traffic flow.
 - **Traffic modeling and simulation.** I build high-fidelity traffic microsimulations for traffic control, anomaly detection, and model calibration. I am a contributor to the microsimulation package Flow and the primary developer of the Anti-Flow package.
 
 # Selected Honors
 
 - **Best Paper Award**, International Conference on Cyber-Physical Systems (IC-CPS), 2025, for "Can control barrier functions keep automated vehicles safe in live freeway traffic?"
-- **NSF CPS Rising Star**, 2023
+- **NSF CPS Rising Star**, 2023. I was selected to participate in the NSF CPR Rising Stars workshop.
 - **NSF Graduate Research Fellowship (NSF-GRFP)**, 2020-2025. One of 20 civil engineers to receive the fellowship in 2020.
 - **Dwight D. Eisenhower Transportation Fellow**, Federal Highway Administration, 2020, 2023, 2024
 - **University Graduate Fellow**, Vanderbilt University, 2019-2022
