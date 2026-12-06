@@ -13,7 +13,7 @@ My current work is focused on building formal methods for real-time control and 
 
 
 <figure>
-  <a href="{{ site.url }}/images/Formal_supervisor_design_pipeline.png"><img src="{{ site.url }}/Formal_supervisor_design_pipeline.png" alt=""></a>
+  <a href="{{ site.url }}/images/Formal_supervisor_design_pipeline.png"><img src="{{ site.url }}/images/Formal_supervisor_design_pipeline.png" alt=""></a>
 </figure>
 
 

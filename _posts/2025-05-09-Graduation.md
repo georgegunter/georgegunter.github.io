@@ -1,13 +1,13 @@
 ---
 layout: post
-title: "Graduate student seminar at U Minn: How have we been using control barrier functions in the field?"
+title: "I defedned my dissertation!"
 date: 2024-01-05
 tags: [research, safe, control]
 comments: false
 share: false
 ---
 
-## Safety critical control
+## 
 
 In the fall semester I was grateful to be invited to give a seminar talk at the University of Minnesota transportation seminar where I talked about the use of "safety critical control" methods in intelligent transportation systems. These are a class of control algorithm designed to make sure systems do *not* enter certain states. Contrast this with the more common control objective of *livenes*, which is a property describing that a system will move to a certain state. Here's a good [contrast between safety and liveness](https://en.wikipedia.org/wiki/Safety_and_liveness_properties).
 
