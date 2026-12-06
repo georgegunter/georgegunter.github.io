@@ -9,7 +9,7 @@ comments: false
 modified: 2026-12-06
 ---
 
-# Biography
+# About George
 
 <figure>
   <a href="{{ site.url }}/images/George_Headshot_LoRes.png"><img src="{{ site.url }}/images/George_Headshot_LoRes.png" alt="George Gunter"></a>
