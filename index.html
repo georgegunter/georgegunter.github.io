@@ -19,7 +19,7 @@ image:
   <a href="{{ site.url }}/images/George_Headshot_LoRes.png"><img src="{{ site.url }}/images/George_Headshot_LoRes.png" alt="George Gunter" style="height: 3in; width: auto;"></a>
 </figure>
 
-<p>I am a postdoctoral researcher in the Applied Artificial Intelligence (AAI) lab in the College of Information Sciences and Technology at Penn State University. My research applies formal methods to transportation cyber-physical systems (CPS). I focus on ways to supervise and assure formal properties of real-time transportation systems.</p>
+<p>I am a postdoctoral researcher in the Applied Artificial Intelligence (AAI) lab in the College of Information Sciences and Technology at Penn State University. My research applies formal methods to transportation cyber-physical systems (CPS). I focus on ways to supervise and assure formal properties of real-time transportation systems. For in-depth descritpions of my research and paper preprints see my <a href="{{ site.url }}/research/">research</a>.</p>
 
 <p>I received my PhD in Civil Engineering from Vanderbilt University in May 2025, advised by Dr. Daniel Work at the Institute for Software Integrated Systems. I hold a B.S. in Civil Engineering (minors in Mathematics and Computer Science) from the University of Illinois at Urbana-Champaign. I was awarded an NSF Graduate Research Fellowship in 2020 to study high-reliability traffic control with automated vehicles.</p>
 
@@ -54,7 +54,7 @@ image:
 
 <h2>Selected Publications</h2>
 
-<p><em>A complete list is available in my <a href="{{ site.url }}/download/George Gunter CV.pdf">CV</a>.</em></p>
+<p><em>A complete list is available on my <a href="{{ site.url }}/download/George Gunter CV.pdf">CV</a>.</em></p>
 
 <ul>
   <li>G. Gunter, M. Nice, M. Bunting, J. Sprinkle, D. Work. "Can control barrier functions keep automated vehicles safe in live freeway traffic?" <em>ACM/IEEE 16th International Conference on Cyber-Physical Systems</em>, 2025. <strong>Best paper award.</strong></li>
@@ -73,37 +73,3 @@ image:
 <p>Email: <a href="mailto:gunter.gl@gmail.com">gunter.gl@gmail.com</a></p>
 
 </section>
-<!-- =================== End Biography / About =================== -->
-
-<h2 id="posts">Recent Posts</h2>
-
-{% for post in paginator.posts %}
-<article class="hentry">
-  <header>
-    {% if post.image.feature %}
-      <div class="entry-image-index">
-        <a href="{{ site.url }}{{ post.url }}" title="{{ post.title }}"><img src="{{ site.url }}/images/{{ post.image.feature }}" alt="{{ post.title }}"></a>
-      </div><!-- /.entry-image -->
-    {% endif %}
-    <div class="entry-meta">
-      <span class="entry-date date published updated"><time datetime="{{ post.date | date_to_xmlschema }}"><a href="{{ site.url }}{{ post.url }}">{{ post.date | date: "%B %d, %Y" }}</a></time></span><span class="author vcard"><span class="fn"><a href="{{ site.url }}/about/" title="About {{ site.owner.name }}">{{ site.owner.name }}</a></span></span>
-      {% if site.reading_time %}
-      <span class="entry-reading-time">
-        <i class="fa fa-clock-o"></i>
-        {% include read-time-index.html %}
-      </span><!-- /.entry-reading-time -->
-      {% endif %}
-    </div><!-- /.entry-meta -->
-    {% if post.link %}
-      <h1 class="entry-title"><a href="{{ site.url }}{{ post.url }}" class="permalink" rel="bookmark" title="{{ post.title }}"><i class="fa fa-bookmark"></i></a> <a href="{{ post.link }}">{{ post.title }}</a></h1>
-    {% else %}
-      <h1 class="entry-title"><a href="{{ site.url }}{{ post.url }}" rel="bookmark" title="{{ post.title }}" itemprop="url">{{ post.title }}</a></h1>
-    {% endif %}
-  </header>
-  <div class="entry-content">
-    {{ post.content }}
-  </div><!-- /.entry-content -->
-</article><!-- /.hentry -->
-{% endfor %}
-
-{% include pagination.html %}

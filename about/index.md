@@ -62,7 +62,7 @@ My work sits at the intersection of control theory, formal methods, and transpor
 - **US DOT SMART: Nashville Route 55 Intelligent Decision Support System** (2026-present). Headway management for high-frequency bus lines using formal methods, high-fidelity simulation, and data analysis.
 - **NSF CPS Frontier: Computation-Aware Algorithmic Design for Cyber-Physical Systems** (2022-2025). Experimental testing of the computational feasibility of safety-critical control algorithms on a live automated vehicle.
 - **C3AI: Detection of compromised automated vehicles in mixed-autonomy traffic** (2021-2023). Digital-twin traffic models and anomaly detection algorithms for finding maliciously controlled vehicles.
-- **NSF CIRCLES** (2019-2022). Verifying properties of traffic wave-smoothing controllers and supervising AV controllers for real-time safety.
+- **DOE CIRCLES** (2019-2022). Verifying properties of traffic wave-smoothing controllers and supervising AV controllers for real-time safety.
 - **NSF STEAD** (2018-2020). Experimental testing of string stability in commercial adaptive cruise control vehicles, with over 1000 miles of driving data collected across 7 vehicle makes.
 
 # Teaching and Mentoring
